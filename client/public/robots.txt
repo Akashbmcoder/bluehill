@@ -1,0 +1,3 @@
+﻿User-agent: *
+Allow: /
+Sitemap: https://bluehill-school.example/sitemap.xml
